@@ -21,8 +21,8 @@
     "web-vitals": "^3.5.0"
   },
   "scripts": {
-    "start": "npx react-scripts start",
-    "build": "npx react-scripts build",
+    "start": "node init && npx react-scripts start",
+    "build": "node init && npx react-scripts build",
     "test": "npx react-scripts test",
     "eject": "npx react-scripts eject"
   },
